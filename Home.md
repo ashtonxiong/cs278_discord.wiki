@@ -1,1 +1,3 @@
-Welcome to the cs278_discord wiki!
+# Welcome to our Wiki! </br>
+
+Use this resource to learn more about our team(:
